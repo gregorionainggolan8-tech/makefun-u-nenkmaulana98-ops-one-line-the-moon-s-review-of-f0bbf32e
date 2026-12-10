@@ -14,4 +14,4 @@ One line (83 characters) in the voice of the Moon reviewing Earth after four bil
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (and a local copy to `out/entry.txt` for verification). Standard library only, no network, no randomness — two runs produce byte-identical output.
+Writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set). Standard library only, no network, no randomness — two runs produce byte-identical output.

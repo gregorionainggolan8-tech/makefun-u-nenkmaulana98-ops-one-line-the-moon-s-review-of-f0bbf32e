@@ -42,8 +42,8 @@ def write_entry(text: str, path: str) -> None:
 
 def main() -> None:
     text = validate(LINE)
-    write_entry(text, "/output/entry.txt")
-    write_entry(text, "out/entry.txt")
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    write_entry(text, os.path.join(output_dir, "entry.txt"))
 
 
 if __name__ == "__main__":
